@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="graphite">#FF1C1C1E</color>
+    <color name="graphite_light">#FF2C2C2E</color>
+    <color name="panel">#F21C1C1E</color>
+    <color name="ash">#FF9A9AA0</color>
+    <color name="text_primary">#FFF2F2F2</color>
+    <color name="brass">#FFD8B46A</color>
+    <color name="tally_red">#FFF2453D</color>
+    <color name="scrim">#59000000</color>
+    <color name="scrim_strong">#B3000000</color>
+</resources>
